@@ -1,0 +1,1231 @@
+{
+  "2026-07-10": {
+    "date": "2026-07-10",
+    "headline": {
+      "es": "Wall Street encadena máximos, Nvidia se estabiliza y el oro sigue firme",
+      "en": "Wall Street extends record run, Nvidia stabilizes, gold stays firm"
+    },
+    "summary": {
+      "es": "El S&P 500 y el Nasdaq marcan nuevos máximos pese al recrudecimiento entre EE.UU. e Irán. Nvidia intenta recuperar los 200 $, Meta sigue digiriendo su apuesta por la nube, y Apple se acerca a máximos por su acuerdo con Broadcom.",
+      "en": "The S&P 500 and Nasdaq hit fresh records despite renewed US-Iran tension. Nvidia tries to reclaim $200, Meta keeps digesting its cloud bet, and Apple nears highs on its Broadcom deal."
+    },
+    "tickers": [
+      {
+        "symbol": "GOLD",
+        "price": "4,139.10",
+        "change_pct": 1.39
+      },
+      {
+        "symbol": "SILVER",
+        "price": "~60.10",
+        "change_pct": 0.5
+      },
+      {
+        "symbol": "IXIC",
+        "price": "26,206.89",
+        "change_pct": 1.3
+      },
+      {
+        "symbol": "SPX",
+        "price": "7,543.64",
+        "change_pct": 0.81
+      },
+      {
+        "symbol": "TSLA",
+        "price": "~424.80",
+        "change_pct": 0.85
+      },
+      {
+        "symbol": "NVDA",
+        "price": "196.93",
+        "change_pct": 0.71
+      },
+      {
+        "symbol": "META",
+        "price": "603.12",
+        "change_pct": -2.02
+      },
+      {
+        "symbol": "AAPL",
+        "price": "311.04",
+        "change_pct": 1.05
+      }
+    ],
+    "sections": [
+      {
+        "asset": {
+          "es": "Oro",
+          "en": "Gold"
+        },
+        "ticker": "GOLD",
+        "price": "4,139.10 $/oz",
+        "change_pct": 1.39,
+        "sentiment": "alcista",
+        "sentiment_score": 0.6,
+        "sentiment_reason": {
+          "es": "Nueva infraestructura de compensación física Hong Kong-Shanghái + 20 meses de compras del PBoC amplían el suelo de demanda.",
+          "en": "New Hong Kong-Shanghai physical settlement link plus 20 straight months of PBoC buying widen the demand floor."
+        },
+        "body": {
+          "es": "El oro se acerca de nuevo a los 4.140 $/oz. Hong Kong ha puesto en marcha un sistema de compensación de oro físico respaldado por once bancos, conectado a la Bolsa de Oro de Shanghái — el mercado lo lee como infraestructura que amplía el suelo de demanda de forma estructural.\n\nEn el corto plazo, el precio sigue moviéndose con cada dato de empleo y las actas de la Fed.",
+          "en": "Gold is closing back in on $4,140/oz. Hong Kong has launched an eleven-bank physical gold settlement system connected to the Shanghai Gold Exchange — read by the market as infrastructure that structurally widens the demand floor.\n\nShort term, price still swings with every US jobs print and Fed minutes release."
+        },
+        "watch": [
+          {
+            "date": "2026-07-10",
+            "event": {
+              "es": "IPC de junio (EE.UU.)",
+              "en": "June US CPI"
+            },
+            "why": {
+              "es": "Un dato caliente reforzaría la subida de tipos y presionaría al oro vía dólar fuerte.",
+              "en": "A hot print would reinforce rate-hike bets and pressure gold via a stronger dollar."
+            }
+          },
+          {
+            "date": "2026-07-29",
+            "event": {
+              "es": "Decisión de tipos del FOMC",
+              "en": "FOMC rate decision"
+            },
+            "why": {
+              "es": "El tono de la rueda de prensa de Warsh moverá el dólar y con él al oro.",
+              "en": "Warsh's press conference tone will move the dollar, and gold with it."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Historial de precios del oro y la plata — USAGOLD",
+            "url": "https://www.usagold.com/daily-silver-price-history/"
+          },
+          {
+            "title": "Cotización de oro al cierre — Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+          },
+          {
+            "title": "Panel de materias primas — Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/%5ESPX/history/"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Plata",
+          "en": "Silver"
+        },
+        "ticker": "SILVER",
+        "price": "~60.10 $/oz",
+        "change_pct": 0.5,
+        "sentiment": "neutral",
+        "sentiment_score": -0.05,
+        "sentiment_reason": {
+          "es": "Tras un tramo muy volátil (62 → 58 → 60 $), el metal se estabiliza.",
+          "en": "After a volatile stretch (62 → 58 → 60 $), the metal is stabilizing."
+        },
+        "body": {
+          "es": "La plata se estabiliza sobre los 60 $/oz tras un tramo muy volátil: superó los 62 $/oz, cayó con fuerza al darse por terminada la tregua con Irán, y ahora recupera algo de terreno con los nuevos ataques en Ormuz.\n\nA diferencia del oro, combina refugio con demanda industrial (electrónica, solar, VE), lo que la hace más volátil en ambas direcciones.",
+          "en": "Silver is stabilizing above $60/oz after a volatile stretch: it topped $62, dropped hard when the Iran truce was declared over, and is now recovering some ground on renewed Hormuz attacks.\n\nUnlike gold, it combines safe-haven demand with industrial demand (electronics, solar, EVs), making it more volatile in both directions."
+        },
+        "watch": [
+          {
+            "date": "2026-07-29",
+            "event": {
+              "es": "Decisión de tipos del FOMC",
+              "en": "FOMC rate decision"
+            },
+            "why": {
+              "es": "La plata amplifica los movimientos del oro ligados al dólar.",
+              "en": "Silver amplifies gold's dollar-driven moves."
+            }
+          },
+          {
+            "date": "próxima sesión",
+            "event": {
+              "es": "Tensión en el Estrecho de Ormuz",
+              "en": "Strait of Hormuz tensions"
+            },
+            "why": {
+              "es": "Una escalada real sostendría la demanda de refugio.",
+              "en": "A real escalation would sustain safe-haven demand."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Precio de la plata hoy — Trading Economics",
+            "url": "https://tradingeconomics.com/commodity/silver"
+          },
+          {
+            "title": "Precios de la plata — Yahoo Finance",
+            "url": "https://finance.yahoo.com/personal-finance/investing/article/silver-prices-today-tuesday-july-7-2026-silver-prices-holding-near-62-124723007.html"
+          },
+          {
+            "title": "Precio de la plata hoy — Forbes Advisor",
+            "url": "https://www.forbes.com/advisor/investing/silver-price/"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Nasdaq Composite",
+          "en": "Nasdaq Composite"
+        },
+        "ticker": "IXIC",
+        "price": "26,206.89",
+        "change_pct": 1.3,
+        "sentiment": "alcista",
+        "sentiment_score": 0.65,
+        "sentiment_reason": {
+          "es": "Fuerte rotación hacia semiconductores (SOXX +5%) devuelve al índice cerca de máximos históricos.",
+          "en": "A strong rotation into semiconductors (SOXX +5%) puts the index back near record highs."
+        },
+        "body": {
+          "es": "El Nasdaq Composite subió un 1,30% hasta 26.206,89 puntos, su mejor sesión en semanas, con una rotación fuerte hacia semiconductores: el ETF SOXX subió más de un 5% y Micron avanzó un 4,5% tras anunciar una inversión de 3.000 millones de dólares en su cadena de suministro en EE.UU.\n\nEl índice queda cerca de su máximo de 52 semanas (27.190,21), aunque la sesión mostró una divergencia clara: el hardware de IA lideró mientras las grandes tecnológicas de software (ETF MAGS) cerraron casi planas.",
+          "en": "The Nasdaq Composite rose 1.30% to 26,206.89, its best session in weeks, on a strong rotation into semiconductors: the SOXX ETF jumped over 5% and Micron gained 4.5% after announcing a $3 billion US supply-chain investment.\n\nThe index sits close to its 52-week high (27,190.21), though the session showed a clear split: AI hardware led while big software/mega-cap tech (MAGS ETF) closed almost flat."
+        },
+        "watch": [
+          {
+            "date": "próxima sesión",
+            "event": {
+              "es": "Debut en bolsa de SK Hynix",
+              "en": "SK Hynix IPO debut"
+            },
+            "why": {
+              "es": "Se ve como termómetro del apetito inversor por el sector de memoria.",
+              "en": "Seen as a gauge of investor appetite for the memory chip sector."
+            }
+          },
+          {
+            "date": "2026-07-16",
+            "event": {
+              "es": "Resultados de TSMC",
+              "en": "TSMC earnings"
+            },
+            "why": {
+              "es": "Primer gran resultado de la cadena de suministro de chips del trimestre.",
+              "en": "First major chip supply-chain earnings report of the quarter."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Nasdaq Composite surges 1.30% — BBN Times",
+            "url": "https://www.bbntimes.com/technology/nasdaq-composite-tech-heavy-index-surges-1-30-to-26-206-89-as-chip-stocks-lead-a-powerful-rally"
+          },
+          {
+            "title": "Stock market today, July 9 — TheStreet",
+            "url": "https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-july-9-2026"
+          },
+          {
+            "title": "Nasdaq Composite jumps as semiconductors rise — The Motley Fool",
+            "url": "https://www.fool.com/investing/2026/07/09/nasdaq-composite-jumps-09-as-semiconductors-rise/"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "S&P 500",
+          "en": "S&P 500"
+        },
+        "ticker": "SPX",
+        "price": "7,543.64",
+        "change_pct": 0.81,
+        "sentiment": "alcista",
+        "sentiment_score": 0.5,
+        "sentiment_reason": {
+          "es": "Máximo histórico con amplitud sana pese al recrudecimiento del conflicto EE.UU.-Irán.",
+          "en": "Record high with healthy breadth despite the renewed US-Iran conflict."
+        },
+        "body": {
+          "es": "El índice cerró en 7.543,64 puntos (+0,81%), otro máximo histórico, incluso después de que EE.UU. lanzara nuevos ataques contra Irán y Teherán respondiera contra países del Golfo. El mercado parece restarle peso al riesgo geopolítico mientras no afecte directamente al petróleo o al consumo.\n\nEl trasfondo de fondo sigue siendo la expectativa de un IPC de junio contenido y una Fed que podría recortar tipos hacia final de año, lo que sostiene la valoración de la renta variable.",
+          "en": "The index closed at 7,543.64 (+0.81%), another record high, even after the US launched fresh strikes on Iran and Tehran retaliated against Gulf states. The market seems to be discounting geopolitical risk as long as it doesn't directly hit oil or consumer spending.\n\nThe underlying backdrop is still a contained June CPI expectation and a Fed that could cut rates later this year, which keeps supporting equity valuations."
+        },
+        "watch": [
+          {
+            "date": "2026-07-10",
+            "event": {
+              "es": "IPC de junio (EE.UU.)",
+              "en": "June US CPI"
+            },
+            "why": {
+              "es": "Dato clave para las expectativas de tipos de la Fed.",
+              "en": "Key data point for Fed rate expectations."
+            }
+          },
+          {
+            "date": "2026-07-29",
+            "event": {
+              "es": "Decisión de tipos del FOMC",
+              "en": "FOMC rate decision"
+            },
+            "why": {
+              "es": "Primera reunión completa de Warsh sin dot plot: más opacidad, más volatilidad potencial.",
+              "en": "Warsh's first full meeting without a dot plot: more opacity, more potential volatility."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Stock market news, July 9 — Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-july-9-093800837.html"
+          },
+          {
+            "title": "S&P 500 (^GSPC) — Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+          },
+          {
+            "title": "Próxima reunión de la Fed — Rankia",
+            "url": "https://www.rankia.com/blog/bolsa-desde-cero/6279811-proxima-reunion-fed"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Tesla",
+          "en": "Tesla"
+        },
+        "ticker": "TSLA",
+        "price": "~424.80",
+        "change_pct": 0.85,
+        "sentiment": "neutral",
+        "sentiment_score": 0.15,
+        "sentiment_reason": {
+          "es": "Buenas entregas del Q2 y avances en robotaxi compiten con una valoración exigente.",
+          "en": "Solid Q2 deliveries and robotaxi progress compete with a demanding valuation."
+        },
+        "body": {
+          "es": "Tesla cotiza cerca de máximos de cuatro semanas: el 2 de julio reportó 480.126 entregas del Q2, muy por encima de las ~406.000 esperadas. Aun así la acción llegó a desplomarse el mismo día, recordatorio de que el mercado ya tenía la mejora en precio. El 5 de julio, su capitalización llegó a igualar la de Meta en 1,48 billones de dólares.\n\nEl lanzamiento del robotaxi en Miami ha devuelto algo de prima especulativa. El resultado trimestral se publica el 22 de julio: la siguiente prueba real.",
+          "en": "Tesla is trading near a four-week high: on July 2 it reported 480,126 Q2 deliveries, well above the ~406,000 expected. Even so, the stock slumped the same day, a reminder the market had already priced in the beat. On July 5, its market cap briefly matched Meta's at $1.48 trillion.\n\nThe Miami robotaxi launch has brought back some speculative premium. Q2 earnings land July 22 — the next real test."
+        },
+        "watch": [
+          {
+            "date": "2026-07-22",
+            "event": {
+              "es": "Resultados del Q2 (tras el cierre)",
+              "en": "Q2 earnings (after close)"
+            },
+            "why": {
+              "es": "Primer test real de márgenes tras el salto en entregas.",
+              "en": "First real margin test after the delivery jump."
+            }
+          },
+          {
+            "date": "próxima sesión",
+            "event": {
+              "es": "Nuevas ciudades para el robotaxi",
+              "en": "New robotaxi cities"
+            },
+            "why": {
+              "es": "Sostiene la narrativa de autonomía que justifica gran parte de la valoración.",
+              "en": "Sustains the autonomy narrative that justifies much of the valuation."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Tesla dio una noticia excelente — The Motley Fool",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-just-delivered-fantastic-news-190500782.html"
+          },
+          {
+            "title": "Meta and Tesla worth the same $1.48T — The Motley Fool",
+            "url": "https://www.fool.com/investing/2026/07/05/"
+          },
+          {
+            "title": "Tesla, Inc. (TSLA) — Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/TSLA/"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Nvidia",
+          "en": "Nvidia"
+        },
+        "ticker": "NVDA",
+        "price": "196.93 $",
+        "change_pct": 0.71,
+        "sentiment": "neutral",
+        "sentiment_score": -0.1,
+        "sentiment_reason": {
+          "es": "El desmentido del retraso de Kyber calma el mercado, pero la acción sigue siendo la peor de su sector en 2026.",
+          "en": "The Kyber delay denial calms the market, but the stock is still its sector's worst performer in 2026."
+        },
+        "body": {
+          "es": "Nvidia cerró en 196,93 $ (+0,71%), recuperando algo de terreno tras perder el nivel de los 200 $ el 23 de junio y caer cerca de un billón de dólares en valor de mercado desde su máximo histórico de mediados de mayo. La compañía negó los rumores de un retraso de su plataforma Kyber NVL144 hasta 2028, lo que impulsó al valor más de un 1% el día del desmentido.\n\nGoldman Sachs considera atractivo el múltiplo actual (21,7 veces beneficio futuro), muy por debajo de su media de cinco años, mientras el mercado rota hacia fabricantes de memoria como Micron y SK Hynix.",
+          "en": "Nvidia closed at $196.93 (+0.71%), recovering some ground after losing the $200 level on June 23 and shedding nearly $1 trillion in market value from its mid-May all-time high. The company denied reports its Kyber NVL144 platform would slip to 2028, which pushed the stock up over 1% on the denial.\n\nGoldman Sachs calls the current multiple (21.7x forward earnings) compelling, well below its five-year average, as the market rotates into memory makers like Micron and SK Hynix instead."
+        },
+        "watch": [
+          {
+            "date": "2026-08-26",
+            "event": {
+              "es": "Resultados del Q2 fiscal 2027",
+              "en": "Q2 FY2027 earnings"
+            },
+            "why": {
+              "es": "Primer resultado tras el bache del año; confirmará si la demanda de Blackwell/Rubin sigue intacta.",
+              "en": "First earnings after this year's slump; will confirm whether Blackwell/Rubin demand is intact."
+            }
+          },
+          {
+            "date": "próxima sesión",
+            "event": {
+              "es": "Resultados de clientes clave (Microsoft, Meta)",
+              "en": "Key customer earnings (Microsoft, Meta)"
+            },
+            "why": {
+              "es": "Su gasto en centros de datos es el mejor indicador adelantado de la demanda de Nvidia.",
+              "en": "Their data-center spending is the best leading indicator of Nvidia demand."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "NVIDIA stock forecast — TradingKey",
+            "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262015350-nvidia-nvda-stock-forecast-july-2026-kyber-denial-goldman-tradingkey"
+          },
+          {
+            "title": "Nvidia's $1 Trillion Slide — Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-07-08/nvidia-s-1-trillion-slide-sends-valuation-to-pre-ai-boom-levels"
+          },
+          {
+            "title": "NVIDIA stock price — StockInvest.us",
+            "url": "https://stockinvest.us/stock-news/nvidia-stock-price-ended-at-19693-on-tuesday-after-gaining-0706-2026-07-07"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Meta",
+          "en": "Meta"
+        },
+        "ticker": "META",
+        "price": "603.12 $",
+        "change_pct": -2.02,
+        "sentiment": "neutral",
+        "sentiment_score": -0.15,
+        "sentiment_reason": {
+          "es": "El mercado no se pone de acuerdo: analistas mantienen compra, pero grandes inversores rotan hacia Alphabet antes de resultados.",
+          "en": "The market can't agree: analysts keep buy ratings, but big investors rotate into Alphabet ahead of earnings."
+        },
+        "body": {
+          "es": "Meta cae a 603,12 $ (-2,02%) en una semana de fuertes vaivenes: subió un 9% el 1 de julio al confirmarse el lanzamiento de Meta Compute, un negocio de nube para vender su capacidad de cómputo sobrante y competir con Amazon, Microsoft y Google, pero después borró buena parte de esa subida entre dudas sobre si la medida esconde una desaceleración del gasto en IA.\n\nCiti, Wells Fargo y Wolfe Research mantienen recomendación de compra con objetivos muy por encima del precio actual, mientras otros inversores institucionales rotan hacia Alphabet. El resultado del segundo trimestre, el 29 de julio, dirá qué lectura tenía razón.",
+          "en": "Meta slid to $603.12 (-2.02%) in a choppy week: it jumped 9% on July 1 after confirming the launch of Meta Compute, a cloud business to sell its spare computing capacity against Amazon, Microsoft and Google, then gave back much of that gain on doubts about whether the move signals slowing AI spend.\n\nCiti, Wells Fargo and Wolfe Research keep buy ratings well above the current price, while some institutional investors rotate into Alphabet instead. Q2 earnings on July 29 will settle which read was right."
+        },
+        "watch": [
+          {
+            "date": "2026-07-29",
+            "event": {
+              "es": "Resultados del segundo trimestre",
+              "en": "Q2 earnings"
+            },
+            "why": {
+              "es": "Confirmará si el capex de IA (125.000-145.000M$ este año) empieza a dar retorno real.",
+              "en": "Will confirm whether this year's $125-145B AI capex is starting to show real returns."
+            }
+          },
+          {
+            "date": "próxima sesión",
+            "event": {
+              "es": "Más detalles sobre Meta Compute",
+              "en": "More details on Meta Compute"
+            },
+            "why": {
+              "es": "Determinará si el mercado lo lee como diversificación inteligente o señal de sobrecapacidad.",
+              "en": "Will determine whether the market reads it as smart diversification or a sign of overbuild."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Meta stock surged 9% — The Motley Fool",
+            "url": "https://www.fool.com/investing/2026/07/06/meta-stock-surged-july-1-report-zuckerberg-cloud/"
+          },
+          {
+            "title": "META Stock Quote — CNN",
+            "url": "https://www.cnn.com/markets/stocks/META"
+          },
+          {
+            "title": "Wall Street dumping Meta for Google — Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-quietly-dumping-143000824.html"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Apple",
+          "en": "Apple"
+        },
+        "ticker": "AAPL",
+        "price": "311.04 $",
+        "change_pct": 1.05,
+        "sentiment": "alcista",
+        "sentiment_score": 0.35,
+        "sentiment_reason": {
+          "es": "El acuerdo con Broadcom refuerza la cadena de suministro, pero el RSI en sobrecompra y el retraso del plegable piden cautela.",
+          "en": "The Broadcom deal strengthens the supply chain, but an overbought RSI and foldable delays call for caution."
+        },
+        "body": {
+          "es": "Apple cotiza cerca de máximos de 52 semanas (317,39 $) tras subir más de un 9% en cinco sesiones, impulsada por la ampliación de su acuerdo con Broadcom hasta 2031 para chips personalizados. El RSI en 70,73 empieza a asomar a zona de sobrecompra.\n\nLa sombra sobre la acción es el iPhone plegable (iPhone Ultra): el analista Ming-Chi Kuo estima una producción de solo 500.000 a 1 millón de unidades en el tercer trimestre, muy por debajo del objetivo inicial de 10 millones.",
+          "en": "Apple is trading near its 52-week high ($317.39) after climbing over 9% in five sessions, driven by the extended Broadcom deal through 2031 for custom chips. RSI at 70.73 is edging into overbought territory.\n\nThe cloud over the stock is the foldable iPhone (iPhone Ultra): analyst Ming-Chi Kuo estimates only 500,000 to 1 million units in Q3, well below the initial 10 million target."
+        },
+        "watch": [
+          {
+            "date": "2026-07-30",
+            "event": {
+              "es": "Resultados del tercer trimestre fiscal",
+              "en": "Fiscal Q3 earnings"
+            },
+            "why": {
+              "es": "Primera guía real sobre márgenes, ritmo de producción del plegable y demanda de iPhone.",
+              "en": "First real guidance on margins, foldable production pace, and iPhone demand."
+            }
+          },
+          {
+            "date": "próxima sesión",
+            "event": {
+              "es": "Nuevos datos de Ming-Chi Kuo",
+              "en": "New Ming-Chi Kuo supply-chain notes"
+            },
+            "why": {
+              "es": "Cada actualización de su cadena de suministro mueve el valor con fuerza.",
+              "en": "Every supply-chain update from him moves the stock sharply."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Apple (AAPL) forecast — TradingKey",
+            "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262017079-apple-aapl-stock-forecast-july-2026-double-top-foldable-delay-tradingkey"
+          },
+          {
+            "title": "Apple stock rises on Broadcom deal — FX Leaders",
+            "url": "https://www.fxleaders.com/news/2026/07/07/apple-stock-rises-as-broadcom-chip-deal-strengthens-long-term-ai-strategy/"
+          },
+          {
+            "title": "Why Apple stock rallied — The Motley Fool",
+            "url": "https://www.fool.com/investing/2026/07/02/why-apple-stock-is-up-today/"
+          }
+        ]
+      }
+    ]
+  },
+  "2026-07-09": {
+    "date": "2026-07-09",
+    "headline": {
+      "es": "El Nasdaq sube pese al recrudecimiento entre EE.UU. e Irán",
+      "en": "Nasdaq rises despite renewed US-Iran escalation"
+    },
+    "summary": {
+      "es": "Sesión mixta: el Nasdaq y el S&P 500 suben apoyados en semiconductores, mientras Meta y Nvidia siguen digiriendo su reciente volatilidad.",
+      "en": "A mixed session: the Nasdaq and S&P 500 rise on semiconductor strength, while Meta and Nvidia keep digesting recent volatility."
+    },
+    "tickers": [
+      {
+        "symbol": "GOLD",
+        "price": "4,081.40",
+        "change_pct": 0.62
+      },
+      {
+        "symbol": "SILVER",
+        "price": "~59.80",
+        "change_pct": -0.3
+      },
+      {
+        "symbol": "IXIC",
+        "price": "25,870.65",
+        "change_pct": 0.2
+      },
+      {
+        "symbol": "SPX",
+        "price": "7,482.71",
+        "change_pct": -0.3
+      },
+      {
+        "symbol": "TSLA",
+        "price": "~421.10",
+        "change_pct": -0.4
+      },
+      {
+        "symbol": "NVDA",
+        "price": "195.55",
+        "change_pct": -1.1
+      },
+      {
+        "symbol": "META",
+        "price": "615.80",
+        "change_pct": 1.91
+      },
+      {
+        "symbol": "AAPL",
+        "price": "308.90",
+        "change_pct": 0.6
+      }
+    ],
+    "sections": [
+      {
+        "asset": {
+          "es": "Oro",
+          "en": "Gold"
+        },
+        "ticker": "GOLD",
+        "price": "4,081.40 $/oz",
+        "change_pct": 0.62,
+        "sentiment": "alcista",
+        "sentiment_score": 0.4,
+        "sentiment_reason": {
+          "es": "Demanda asiática sostenida y dólar débil.",
+          "en": "Sustained Asian demand and a weak dollar."
+        },
+        "body": {
+          "es": "El oro avanza un 0,62% hasta 4.081,40 $/oz, apoyado en la debilidad del dólar y la demanda de los bancos centrales asiáticos.",
+          "en": "Gold rises 0.62% to $4,081.40/oz, supported by dollar weakness and Asian central bank demand."
+        },
+        "watch": [
+          {
+            "date": "2026-07-10",
+            "event": {
+              "es": "IPC de junio (EE.UU.)",
+              "en": "June US CPI"
+            },
+            "why": {
+              "es": "Dato clave para la trayectoria del dólar.",
+              "en": "Key data point for the dollar's path."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Historial de precios del oro y la plata — USAGOLD",
+            "url": "https://www.usagold.com/daily-silver-price-history/"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Plata",
+          "en": "Silver"
+        },
+        "ticker": "SILVER",
+        "price": "~59.80 $/oz",
+        "change_pct": -0.3,
+        "sentiment": "neutral",
+        "sentiment_score": -0.1,
+        "sentiment_reason": {
+          "es": "Ligera toma de beneficios tras varias sesiones de subida.",
+          "en": "Slight profit-taking after several up sessions."
+        },
+        "body": {
+          "es": "La plata cede un 0,30% hasta 59,80 $/oz, en una pausa técnica tras el fuerte movimiento de la semana.",
+          "en": "Silver dips 0.30% to $59.80/oz, a technical pause after the week's sharp move."
+        },
+        "watch": [
+          {
+            "date": "próxima sesión",
+            "event": {
+              "es": "Evolución de Ormuz",
+              "en": "Hormuz developments"
+            },
+            "why": {
+              "es": "Sigue siendo el catalizador dominante.",
+              "en": "Still the dominant catalyst."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Precio de la plata hoy — Trading Economics",
+            "url": "https://tradingeconomics.com/commodity/silver"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Nasdaq Composite",
+          "en": "Nasdaq Composite"
+        },
+        "ticker": "IXIC",
+        "price": "25,870.65",
+        "change_pct": 0.2,
+        "sentiment": "neutral",
+        "sentiment_score": 0.2,
+        "sentiment_reason": {
+          "es": "Ganancias moderadas por IA pese a la escalada geopolítica.",
+          "en": "Modest AI-driven gains despite geopolitical escalation."
+        },
+        "body": {
+          "es": "El Nasdaq Composite sube un 0,20% hasta 25.870,65 puntos, con las grandes tecnológicas de IA sosteniendo el índice pese a la reanudación de ataques entre EE.UU. e Irán.",
+          "en": "The Nasdaq Composite rises 0.20% to 25,870.65, with big AI tech names holding up the index despite renewed US-Iran strikes."
+        },
+        "watch": [
+          {
+            "date": "2026-07-16",
+            "event": {
+              "es": "Resultados de TSMC",
+              "en": "TSMC earnings"
+            },
+            "why": {
+              "es": "Primer gran resultado de chips del trimestre.",
+              "en": "First major chip earnings of the quarter."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Stock market news, July 9 — Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-july-9-093800837.html"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "S&P 500",
+          "en": "S&P 500"
+        },
+        "ticker": "SPX",
+        "price": "7,482.71",
+        "change_pct": -0.3,
+        "sentiment": "neutral",
+        "sentiment_score": -0.15,
+        "sentiment_reason": {
+          "es": "Leve retroceso por cautela ante la escalada en Ormuz.",
+          "en": "Slight pullback on caution over the Hormuz escalation."
+        },
+        "body": {
+          "es": "El S&P 500 retrocede un 0,30% hasta 7.482,71 puntos, con seis de once sectores en positivo, en una sesión de digestión tras varios máximos históricos seguidos.",
+          "en": "The S&P 500 slips 0.30% to 7,482.71, with six of eleven sectors positive, in a digestion session after several straight record highs."
+        },
+        "watch": [
+          {
+            "date": "2026-07-29",
+            "event": {
+              "es": "Decisión de tipos del FOMC",
+              "en": "FOMC rate decision"
+            },
+            "why": {
+              "es": "Próxima gran cita de política monetaria.",
+              "en": "Next major monetary policy event."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "S&P 500 (^GSPC) — Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Tesla",
+          "en": "Tesla"
+        },
+        "ticker": "TSLA",
+        "price": "~421.10",
+        "change_pct": -0.4,
+        "sentiment": "neutral",
+        "sentiment_score": 0.05,
+        "sentiment_reason": {
+          "es": "Consolidación tras el rally de las entregas del Q2.",
+          "en": "Consolidation after the Q2 delivery rally."
+        },
+        "body": {
+          "es": "Tesla cede un 0,40% hasta cerca de 421 $, consolidando las ganancias de la semana previa tras el buen dato de entregas del segundo trimestre.",
+          "en": "Tesla dips 0.40% to around $421, consolidating the prior week's gains after the strong Q2 delivery number."
+        },
+        "watch": [
+          {
+            "date": "2026-07-22",
+            "event": {
+              "es": "Resultados del Q2",
+              "en": "Q2 earnings"
+            },
+            "why": {
+              "es": "Próxima gran prueba para el valor.",
+              "en": "Next big test for the stock."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Tesla, Inc. (TSLA) — Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/TSLA/"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Nvidia",
+          "en": "Nvidia"
+        },
+        "ticker": "NVDA",
+        "price": "195.55 $",
+        "change_pct": -1.1,
+        "sentiment": "bajista",
+        "sentiment_score": -0.3,
+        "sentiment_reason": {
+          "es": "Sigue rezagada frente a sus pares de semiconductores en 2026.",
+          "en": "Still lagging its semiconductor peers in 2026."
+        },
+        "body": {
+          "es": "Nvidia cae un 1,10% hasta 195,55 $, continuando su peor año relativo desde el inicio del boom de la IA, mientras el mercado favorece a los fabricantes de memoria.",
+          "en": "Nvidia falls 1.10% to $195.55, extending its worst relative year since the AI boom began, as the market favors memory makers instead."
+        },
+        "watch": [
+          {
+            "date": "2026-08-26",
+            "event": {
+              "es": "Resultados del Q2 fiscal 2027",
+              "en": "Q2 FY2027 earnings"
+            },
+            "why": {
+              "es": "Confirmará el estado real de la demanda.",
+              "en": "Will confirm the real state of demand."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Nvidia's $1 Trillion Slide — Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-07-08/nvidia-s-1-trillion-slide-sends-valuation-to-pre-ai-boom-levels"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Meta",
+          "en": "Meta"
+        },
+        "ticker": "META",
+        "price": "615.80 $",
+        "change_pct": 1.91,
+        "sentiment": "alcista",
+        "sentiment_score": 0.3,
+        "sentiment_reason": {
+          "es": "Rebote tras la caída previa, con el mercado digiriendo la noticia de Meta Compute.",
+          "en": "Bounce after the prior drop, as the market digests the Meta Compute news."
+        },
+        "body": {
+          "es": "Meta sube un 1,91% hasta 615,80 $, recuperando parte del terreno perdido mientras el mercado sigue debatiendo si su entrada en la nube es una buena noticia o una señal de sobrecapacidad.",
+          "en": "Meta rises 1.91% to $615.80, recovering some lost ground as the market keeps debating whether its cloud push is good news or a sign of overbuild."
+        },
+        "watch": [
+          {
+            "date": "2026-07-29",
+            "event": {
+              "es": "Resultados del segundo trimestre",
+              "en": "Q2 earnings"
+            },
+            "why": {
+              "es": "Clave para validar el gasto en IA.",
+              "en": "Key to validating AI spend."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Meta stock surged 9% — The Motley Fool",
+            "url": "https://www.fool.com/investing/2026/07/06/meta-stock-surged-july-1-report-zuckerberg-cloud/"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Apple",
+          "en": "Apple"
+        },
+        "ticker": "AAPL",
+        "price": "308.90 $",
+        "change_pct": 0.6,
+        "sentiment": "alcista",
+        "sentiment_score": 0.3,
+        "sentiment_reason": {
+          "es": "Sigue de cerca de máximos por el acuerdo con Broadcom.",
+          "en": "Still near highs on the Broadcom deal."
+        },
+        "body": {
+          "es": "Apple sube un 0,60% hasta 308,90 $, mantenida cerca de máximos de 52 semanas gracias al acuerdo ampliado con Broadcom.",
+          "en": "Apple rises 0.60% to $308.90, holding near its 52-week high on the extended Broadcom deal."
+        },
+        "watch": [
+          {
+            "date": "2026-07-30",
+            "event": {
+              "es": "Resultados del Q3 fiscal",
+              "en": "Fiscal Q3 earnings"
+            },
+            "why": {
+              "es": "Guía clave sobre el iPhone plegable.",
+              "en": "Key guidance on the foldable iPhone."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Apple stock rises on Broadcom deal — FX Leaders",
+            "url": "https://www.fxleaders.com/news/2026/07/07/apple-stock-rises-as-broadcom-chip-deal-strengthens-long-term-ai-strategy/"
+          }
+        ]
+      }
+    ]
+  },
+  "2026-07-08": {
+    "date": "2026-07-08",
+    "headline": {
+      "es": "Wall Street cae mientras EE.UU. reanuda ataques contra Irán",
+      "en": "Wall Street falls as the US resumes strikes on Iran"
+    },
+    "summary": {
+      "es": "Sesión de aversión al riesgo: el Dow, el S&P 500 y el Nasdaq caen mientras el petróleo sube con fuerza por la escalada en Ormuz.",
+      "en": "A risk-off session: the Dow, S&P 500 and Nasdaq fall while oil surges on the Hormuz escalation."
+    },
+    "tickers": [
+      {
+        "symbol": "GOLD",
+        "price": "4,057.20",
+        "change_pct": 0.85
+      },
+      {
+        "symbol": "SILVER",
+        "price": "~60.40",
+        "change_pct": 1.2
+      },
+      {
+        "symbol": "IXIC",
+        "price": "25,818.69",
+        "change_pct": -1.16
+      },
+      {
+        "symbol": "SPX",
+        "price": "7,503.85",
+        "change_pct": -0.45
+      },
+      {
+        "symbol": "TSLA",
+        "price": "~422.90",
+        "change_pct": -1.6
+      },
+      {
+        "symbol": "NVDA",
+        "price": "198.10",
+        "change_pct": -2.3
+      },
+      {
+        "symbol": "META",
+        "price": "603.98",
+        "change_pct": -1.8
+      },
+      {
+        "symbol": "AAPL",
+        "price": "307.20",
+        "change_pct": -0.2
+      }
+    ],
+    "sections": [
+      {
+        "asset": {
+          "es": "Oro",
+          "en": "Gold"
+        },
+        "ticker": "GOLD",
+        "price": "4,057.20 $/oz",
+        "change_pct": 0.85,
+        "sentiment": "alcista",
+        "sentiment_score": 0.5,
+        "sentiment_reason": {
+          "es": "Demanda de refugio ante la escalada en Ormuz.",
+          "en": "Safe-haven demand on the Hormuz escalation."
+        },
+        "body": {
+          "es": "El oro sube un 0,85% hasta 4.057,20 $/oz, favorecido por la búsqueda de refugio tras la reanudación de ataques entre EE.UU. e Irán.",
+          "en": "Gold rises 0.85% to $4,057.20/oz, favored by safe-haven flows after renewed US-Iran strikes."
+        },
+        "watch": [
+          {
+            "date": "próxima sesión",
+            "event": {
+              "es": "Evolución de Ormuz",
+              "en": "Hormuz developments"
+            },
+            "why": {
+              "es": "Catalizador dominante de corto plazo.",
+              "en": "Dominant short-term catalyst."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Historial de precios del oro y la plata — USAGOLD",
+            "url": "https://www.usagold.com/daily-silver-price-history/"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Plata",
+          "en": "Silver"
+        },
+        "ticker": "SILVER",
+        "price": "~60.40 $/oz",
+        "change_pct": 1.2,
+        "sentiment": "alcista",
+        "sentiment_score": 0.4,
+        "sentiment_reason": {
+          "es": "Refugio + presión del petróleo al alza.",
+          "en": "Safe-haven demand plus upward oil pressure."
+        },
+        "body": {
+          "es": "La plata sube un 1,20% hasta 60,40 $/oz, en línea con el oro ante el repunte de la tensión geopolítica.",
+          "en": "Silver rises 1.20% to $60.40/oz, tracking gold as geopolitical tension flares up again."
+        },
+        "watch": [
+          {
+            "date": "próxima sesión",
+            "event": {
+              "es": "Evolución de Ormuz",
+              "en": "Hormuz developments"
+            },
+            "why": {
+              "es": "Determinará si el rally continúa.",
+              "en": "Will determine whether the rally continues."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Precio de la plata hoy — Trading Economics",
+            "url": "https://tradingeconomics.com/commodity/silver"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Nasdaq Composite",
+          "en": "Nasdaq Composite"
+        },
+        "ticker": "IXIC",
+        "price": "25,818.69",
+        "change_pct": -1.16,
+        "sentiment": "bajista",
+        "sentiment_score": -0.4,
+        "sentiment_reason": {
+          "es": "Rotación fuera de la IA ante el repunte del petróleo y el riesgo geopolítico.",
+          "en": "Rotation out of AI names on the oil spike and geopolitical risk."
+        },
+        "body": {
+          "es": "El Nasdaq Composite cae un 1,16% hasta 25.818,69 puntos, con Micron, KLA, Marvell, Broadcom y AMD entre los mayores lastres del día.",
+          "en": "The Nasdaq Composite falls 1.16% to 25,818.69, with Micron, KLA, Marvell, Broadcom and AMD among the day's biggest drags."
+        },
+        "watch": [
+          {
+            "date": "2026-07-16",
+            "event": {
+              "es": "Resultados de TSMC",
+              "en": "TSMC earnings"
+            },
+            "why": {
+              "es": "Podría confirmar o desmentir la preocupación por la demanda.",
+              "en": "Could confirm or ease demand concerns."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Stock market news, July 7 — CNBC",
+            "url": "https://www.cnbc.com/2026/07/06/stock-market-today-live-updates.html"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "S&P 500",
+          "en": "S&P 500"
+        },
+        "ticker": "SPX",
+        "price": "7,503.85",
+        "change_pct": -0.45,
+        "sentiment": "bajista",
+        "sentiment_score": -0.3,
+        "sentiment_reason": {
+          "es": "Aversión al riesgo generalizada por la escalada en Oriente Medio.",
+          "en": "Broad risk aversion on the Middle East escalation."
+        },
+        "body": {
+          "es": "El S&P 500 cae un 0,45% hasta 7.503,85 puntos, arrastrado por el repunte del petróleo y la incertidumbre geopolítica.",
+          "en": "The S&P 500 falls 0.45% to 7,503.85, dragged down by the oil spike and geopolitical uncertainty."
+        },
+        "watch": [
+          {
+            "date": "2026-07-10",
+            "event": {
+              "es": "IPC de junio (EE.UU.)",
+              "en": "June US CPI"
+            },
+            "why": {
+              "es": "Podría reforzar o calmar la aversión al riesgo.",
+              "en": "Could reinforce or ease risk aversion."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Stock market news, July 7 — CNBC",
+            "url": "https://www.cnbc.com/2026/07/06/stock-market-today-live-updates.html"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Tesla",
+          "en": "Tesla"
+        },
+        "ticker": "TSLA",
+        "price": "~422.90",
+        "change_pct": -1.6,
+        "sentiment": "neutral",
+        "sentiment_score": -0.1,
+        "sentiment_reason": {
+          "es": "Arrastrada por la caída generalizada del mercado.",
+          "en": "Dragged down by the broad market decline."
+        },
+        "body": {
+          "es": "Tesla cae un 1,60% hasta cerca de 423 $, en línea con la caída generalizada de la renta variable tecnológica.",
+          "en": "Tesla falls 1.60% to around $423, in line with the broad decline in tech equities."
+        },
+        "watch": [
+          {
+            "date": "2026-07-22",
+            "event": {
+              "es": "Resultados del Q2",
+              "en": "Q2 earnings"
+            },
+            "why": {
+              "es": "Próxima gran prueba para el valor.",
+              "en": "Next big test for the stock."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Tesla, Inc. (TSLA) — Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/TSLA/"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Nvidia",
+          "en": "Nvidia"
+        },
+        "ticker": "NVDA",
+        "price": "198.10 $",
+        "change_pct": -2.3,
+        "sentiment": "bajista",
+        "sentiment_score": -0.45,
+        "sentiment_reason": {
+          "es": "Entre los mayores lastres de la rotación fuera de semiconductores de IA.",
+          "en": "Among the biggest drags in the rotation out of AI semiconductors."
+        },
+        "body": {
+          "es": "Nvidia cae un 2,30% hasta 198,10 $, en una sesión de fuerte rotación fuera de los grandes nombres de la IA.",
+          "en": "Nvidia falls 2.30% to $198.10, in a session of heavy rotation out of major AI names."
+        },
+        "watch": [
+          {
+            "date": "2026-08-26",
+            "event": {
+              "es": "Resultados del Q2 fiscal 2027",
+              "en": "Q2 FY2027 earnings"
+            },
+            "why": {
+              "es": "Confirmará el estado real de la demanda.",
+              "en": "Will confirm the real state of demand."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "NVIDIA stock price — StockInvest.us",
+            "url": "https://stockinvest.us/stock-news/nvidia-stock-price-ended-at-19693-on-tuesday-after-gaining-0706-2026-07-07"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Meta",
+          "en": "Meta"
+        },
+        "ticker": "META",
+        "price": "603.98 $",
+        "change_pct": -1.8,
+        "sentiment": "bajista",
+        "sentiment_score": -0.35,
+        "sentiment_reason": {
+          "es": "El mercado sigue sin decidir si Meta Compute es buena o mala noticia.",
+          "en": "The market still can't decide if Meta Compute is good or bad news."
+        },
+        "body": {
+          "es": "Meta cae un 1,80% hasta 603,98 $, continuando la volatilidad de la semana en torno a su anuncio de negocio de nube.",
+          "en": "Meta falls 1.80% to $603.98, continuing the week's volatility around its cloud business announcement."
+        },
+        "watch": [
+          {
+            "date": "2026-07-29",
+            "event": {
+              "es": "Resultados del segundo trimestre",
+              "en": "Q2 earnings"
+            },
+            "why": {
+              "es": "Clave para validar el gasto en IA.",
+              "en": "Key to validating AI spend."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "META Stock Quote — CNN",
+            "url": "https://www.cnn.com/markets/stocks/META"
+          }
+        ]
+      },
+      {
+        "asset": {
+          "es": "Apple",
+          "en": "Apple"
+        },
+        "ticker": "AAPL",
+        "price": "307.20 $",
+        "change_pct": -0.2,
+        "sentiment": "neutral",
+        "sentiment_score": 0.1,
+        "sentiment_reason": {
+          "es": "Pausa leve tras varias sesiones de subida por el acuerdo con Broadcom.",
+          "en": "Slight pause after several up sessions on the Broadcom deal."
+        },
+        "body": {
+          "es": "Apple cede un 0,20% hasta 307,20 $, una pausa menor tras el fuerte impulso de los días previos.",
+          "en": "Apple dips 0.20% to $307.20, a minor pause after the prior days' strong push."
+        },
+        "watch": [
+          {
+            "date": "2026-07-30",
+            "event": {
+              "es": "Resultados del Q3 fiscal",
+              "en": "Fiscal Q3 earnings"
+            },
+            "why": {
+              "es": "Guía clave sobre el iPhone plegable.",
+              "en": "Key guidance on the foldable iPhone."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "Apple stock rises on Broadcom deal — FX Leaders",
+            "url": "https://www.fxleaders.com/news/2026/07/07/apple-stock-rises-as-broadcom-chip-deal-strengthens-long-term-ai-strategy/"
+          }
+        ]
+      }
+    ]
+  }
+}

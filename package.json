@@ -1,0 +1,13 @@
+{
+  "name": "index-for-thought",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Briefing diario de mercados (oro, plata, Nasdaq, S&P 500, Tesla, Nvidia, Meta, Apple) generado con la API de Claude.",
+  "scripts": {
+    "generate": "node scripts/generate-article.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
